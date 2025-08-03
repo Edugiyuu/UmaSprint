@@ -1,0 +1,41 @@
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 12px;
+    background-color: #ffffff;
+    height: 72px;
+    width: 100%;
+}
+.headerContent{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 80px;
+}
+.headerLink{
+    text-decoration: none;
+    color: #000000;
+    font-size: 18px;
+    font-weight: 550;
+}
+
+#Home.active,#Horses.active, #Skills.active, #Guide.active{
+    color: #050505;
+    border-bottom: 3px solid #000000;
+    margin-top: 5px;
+    padding: 2px;
+}
+#Login{
+    border: 1px solid rgb(218, 218, 218);
+    padding: 12px 35px;
+    border-radius: 40px;
+    background-color: rgb(17, 200, 241);
+    color: white;
+    margin-right: 35px;
+}
+
+#HorseLogo{
+    width: 50px;
+    height: 50px;
+}
